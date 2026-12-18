@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Side-Swipe</string>
+    <string name="accessibility_service_name">Side-Swipe Quick Switch</string>
+    <string name="accessibility_service_description">Enables Side-Swipe to perform the Recent Apps action when you swipe the bottom overlay bar.</string>
+</resources>
